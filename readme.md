@@ -21,3 +21,8 @@ The virtual tour guide will provide information about different buildings and la
 # License
 
 The VR College Campus Experience is released under the MIT License. You are free to use, modify, and distribute the project files as you see fit. However, we ask that you give credit to the original developers if you use our work in your own projects.
+
+## Development log
+
+### 2023-04-13
+- Simplify the dependency version so a failure names the thing that actually failed.
