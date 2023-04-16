@@ -26,3 +26,7 @@ The VR College Campus Experience is released under the MIT License. You are free
 
 ### 2023-04-13
 - Simplify the dependency version so a failure names the thing that actually failed.
+
+### 2023-04-16
+- Unify the request handler so a truncated input is rejected rather than silently accepted.
+- Hoist the pagination cursor so a truncated input is rejected rather than silently accepted.
