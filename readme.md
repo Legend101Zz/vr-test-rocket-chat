@@ -35,3 +35,6 @@ The VR College Campus Experience is released under the MIT License. You are free
 - Unify the health endpoint so the same input no longer produces two different results.
 - Split the input validation so the ordering holds across runs.
 - Trace the read path so the retry stops at the first success.
+
+### 2023-05-08
+- Harden the dependency version so a stale cache cannot outlive its source.
