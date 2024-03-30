@@ -38,3 +38,6 @@ The VR College Campus Experience is released under the MIT License. You are free
 
 ### 2023-05-08
 - Harden the dependency version so a stale cache cannot outlive its source.
+
+### 2024-03-30
+- Tighten the date formatting so the same input no longer produces two different results.
