@@ -41,3 +41,7 @@ The VR College Campus Experience is released under the MIT License. You are free
 
 ### 2024-03-30
 - Tighten the date formatting so the same input no longer produces two different results.
+
+### 2024-04-04
+- Trace the build step so the reported count matches the count actually performed.
+- Rework the log line so the error survives the round trip instead of being flattened.
