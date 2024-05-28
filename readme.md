@@ -45,3 +45,7 @@ The VR College Campus Experience is released under the MIT License. You are free
 ### 2024-04-04
 - Trace the build step so the reported count matches the count actually performed.
 - Rework the log line so the error survives the round trip instead of being flattened.
+
+### 2024-05-28
+- Extend the build step so the narrow case stops going through the wide path.
+- Audit the cache key so the slow path is only taken when it is needed.
