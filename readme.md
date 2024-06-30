@@ -49,3 +49,8 @@ The VR College Campus Experience is released under the MIT License. You are free
 ### 2024-05-28
 - Extend the build step so the narrow case stops going through the wide path.
 - Audit the cache key so the slow path is only taken when it is needed.
+
+### 2024-06-30
+- Correct the config loader so the narrow case stops going through the wide path.
+- Guard the test fixture so the narrow case stops going through the wide path.
+- Harden the null check so the same input no longer produces two different results.
