@@ -54,3 +54,6 @@ The VR College Campus Experience is released under the MIT License. You are free
 - Correct the config loader so the narrow case stops going through the wide path.
 - Guard the test fixture so the narrow case stops going through the wide path.
 - Harden the null check so the same input no longer produces two different results.
+
+### 2024-08-26
+- Instrument the request handler so the reported count matches the count actually performed.
