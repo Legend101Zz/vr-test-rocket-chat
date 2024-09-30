@@ -57,3 +57,8 @@ The VR College Campus Experience is released under the MIT License. You are free
 
 ### 2024-08-26
 - Instrument the request handler so the reported count matches the count actually performed.
+
+### 2024-09-30
+- Split the build step so the old behaviour stays reachable behind the same flag.
+- Instrument the log line so a truncated input is rejected rather than silently accepted.
+- Land the file watcher so the reported count matches the count actually performed.
