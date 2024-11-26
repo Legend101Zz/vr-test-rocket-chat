@@ -62,3 +62,6 @@ The VR College Campus Experience is released under the MIT License. You are free
 - Split the build step so the old behaviour stays reachable behind the same flag.
 - Instrument the log line so a truncated input is rejected rather than silently accepted.
 - Land the file watcher so the reported count matches the count actually performed.
+
+### 2024-11-26
+- Fix the cold start so the old behaviour stays reachable behind the same flag.
