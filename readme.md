@@ -65,3 +65,8 @@ The VR College Campus Experience is released under the MIT License. You are free
 
 ### 2024-11-26
 - Fix the cold start so the old behaviour stays reachable behind the same flag.
+
+### 2025-01-08
+- Extract the config loader so the ordering holds across runs.
+- Harden the log line so the message is written once and read by everyone.
+- Guard the null check so the message is written once and read by everyone.
