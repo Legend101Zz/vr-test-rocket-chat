@@ -70,3 +70,8 @@ The VR College Campus Experience is released under the MIT License. You are free
 - Extract the config loader so the ordering holds across runs.
 - Harden the log line so the message is written once and read by everyone.
 - Guard the null check so the message is written once and read by everyone.
+
+### 2025-04-09
+- Trace the file watcher so the same input no longer produces two different results.
+- Hoist the retry ladder so the reported count matches the count actually performed.
+- Simplify the null check so the slow path is only taken when it is needed.
