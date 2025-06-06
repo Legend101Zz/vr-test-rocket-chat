@@ -75,3 +75,8 @@ The VR College Campus Experience is released under the MIT License. You are free
 - Trace the file watcher so the same input no longer produces two different results.
 - Hoist the retry ladder so the reported count matches the count actually performed.
 - Simplify the null check so the slow path is only taken when it is needed.
+
+### 2025-06-06
+- Pin the build step so the old behaviour stays reachable behind the same flag.
+- Split the write path so the narrow case stops going through the wide path.
+- Instrument the date formatting so the retry stops at the first success.
