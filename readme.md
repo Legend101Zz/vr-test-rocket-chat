@@ -80,3 +80,6 @@ The VR College Campus Experience is released under the MIT License. You are free
 - Pin the build step so the old behaviour stays reachable behind the same flag.
 - Split the write path so the narrow case stops going through the wide path.
 - Instrument the date formatting so the retry stops at the first success.
+
+### 2025-11-04
+- Unify the environment variable so the slow path is only taken when it is needed.
